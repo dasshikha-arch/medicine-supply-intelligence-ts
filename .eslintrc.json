@@ -1,0 +1,32 @@
+{
+  "root": true,
+  "env": {
+    "browser": true,
+    "node": true,
+    "es2022": true
+  },
+  "parser": "@typescript-eslint/parser",
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "module",
+    "project": "./tsconfig.json"
+  },
+  "plugins": ["@typescript-eslint", "react-hooks"],
+  "extends": [
+    "eslint:recommended",
+    "plugin:@typescript-eslint/strict",
+    "plugin:react-hooks/recommended"
+  ],
+  "rules": {
+    "@typescript-eslint/no-explicit-any": "error",
+    "@typescript-eslint/ban-ts-comment": "error",
+    "no-console": "error",
+    "complexity": ["error", 9],
+    "max-depth": ["error", 3],
+    "max-lines-per-function": ["error", 45],
+    "max-len": ["error", { "code": 100 }],
+    "eqeqeq": "error",
+    "no-eval": "error"
+  },
+  "ignorePatterns": ["dist", "dist-server", "node_modules", "scripts"]
+}
